@@ -1,0 +1,19 @@
+{
+  "name": "swag/theme-skeleton",
+  "description": "Theme skeleton plugin",
+  "version": "1.0.1",
+  "type": "shopware-platform-plugin",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "HomSymJitenderPathakExtended\\": "src/"
+    }
+  },
+  "extra": {
+    "shopware-plugin-class": "HomSymJitenderPathakExtended\\HomSymJitenderPathakExtended",
+    "label": {
+      "de-DE": "Theme HomSymJitenderPathakExtended plugin",
+      "en-GB": "Theme HomSymJitenderPathakExtended plugin"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{% sw_extends '@Storefront/storefront/layout/header/header.html.twig' %}
+
+{% block layout_header_actions %}
+    {{ parent() }}
+        <div class="currencies-menu" style="width: auto;">
+        <label for="darkModeToggle" class="dark-mode-switch" style="cursor: pointer; color: inherit;">
+            Dark Mode
+            <input type="checkbox" id="darkModeToggle" style="margin-left: 6px; cursor: pointer;" />
+        </label>
+    </div>
+{% endblock %}
